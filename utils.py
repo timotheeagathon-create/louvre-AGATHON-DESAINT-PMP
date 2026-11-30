@@ -15,11 +15,17 @@ def charger_fichier(nom):
 print(charger_fichier("visiteurs.json"))
 
 
-#3 a faire encore j'ai pas compris
+#3 fait
 def ecrire_json(donnees, nom):
+    os.makedirs("data", exist_ok=True)
+    with open(chemin(nom), "w", encoding="utf-8") as f:
+        json.dump(donnees, f, ensure_ascii=False, indent=4)
 
-#4 a faire encore aussi
+#4 fait
 def noter_au_journal(message):
+    os.makedirs("data", exist_ok=True)
+    with open(chemin("journal_enquete.txt"), "a", encoding="utf-8") as f:
+        f.write(message + "\n")
 
 #5 fait
 def remplacer_rapport(contenu):
