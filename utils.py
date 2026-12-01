@@ -9,7 +9,7 @@ print(charger_fichier("visiteurs.json"))
 # 2
 def ecrire_json(donnees, nom):
     with open(chemin(nom), "w", encoding="utf-8") as f:
-        json.dump(donnees, f, ensure_ascii=False, indent=4)
+        f.write(str(donnees))
 
 # 3
 def noter_au_journal(message):
