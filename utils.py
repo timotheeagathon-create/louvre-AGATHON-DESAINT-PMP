@@ -4,19 +4,6 @@ import json
 def chemin(nom):
     return f"data/{nom}"
 
-print(chemin("visiteurs.json"))
-
-#2 fait
-dimport json
-
-def chemin(nom):
-    return "data/" + nom
-
-# 1
-def charger_fichier(nom):
-    with open(chemin(nom), "r", encoding="utf-8") as f:
-        return json.load(f)
-
 print(charger_fichier("visiteurs.json"))
 
 # 2
